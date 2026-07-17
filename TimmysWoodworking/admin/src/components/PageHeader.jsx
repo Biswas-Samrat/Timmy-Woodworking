@@ -1,0 +1,1 @@
+export default function PageHeader({ title, subtitle }) { return <div className="mb-6"><h1 className="font-display text-3xl font-bold">{title}</h1>{subtitle && <p className="mt-1 text-[#6b5647]">{subtitle}</p>}</div>; }

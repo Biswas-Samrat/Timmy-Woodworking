@@ -1,0 +1,30 @@
+{
+  "name": "timmys-woodworking-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/utils/seedAdmin.js"
+  },
+  "dependencies": {
+    "bcrypt": "latest",
+    "cloudinary": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "express-mongo-sanitize": "latest",
+    "express-rate-limit": "latest",
+    "express-validator": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "latest",
+    "mongoose": "latest",
+    "morgan": "latest",
+    "multer": "latest",
+    "nodemailer": "latest",
+    "slugify": "latest",
+    "xss": "latest",
+    "nodemon": "latest"
+  }
+}

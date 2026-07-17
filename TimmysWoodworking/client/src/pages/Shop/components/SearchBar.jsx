@@ -1,0 +1,3 @@
+export default function SearchBar({ filters, setFilters }) {
+  return <div className="flex flex-col gap-3 sm:flex-row"><input className="input" value={filters.search} onChange={(e) => setFilters({ ...filters, search: e.target.value, page: 1 })} placeholder="Search products" /><select className="input sm:max-w-56" value={filters.sort} onChange={(e) => setFilters({ ...filters, sort: e.target.value, page: 1 })}><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="featured">Featured</option><option value="price_asc">Price: Low to High</option><option value="price_desc">Price: High to Low</option><option value="name">Name</option></select></div>;
+}

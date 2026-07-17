@@ -1,0 +1,15 @@
+import express from 'express';
+import { body } from 'express-validator';
+import { adminListProducts, createProduct, deleteProduct, featuredProducts, getProduct, listProducts, updateProduct } from '../controllers/productController.js';
+import { protect } from '../middleware/authMiddleware.js';
+import { upload } from '../middleware/uploadMiddleware.js';
+import { validate } from '../validators/commonValidators.js';
+const router = express.Router();
+router.get('/', listProducts);
+router.get('/featured', featuredProducts);
+router.get('/admin/all', protect, adminListProducts);
+router.get('/:slug', getProduct);
+router.post('/', protect, upload.array('images', 8), [body('name').notEmpty(), body('price').isFloat({ min: 0 }), body('category').notEmpty()], validate, createProduct);
+router.put('/:id', protect, upload.array('images', 8), updateProduct);
+router.delete('/:id', protect, deleteProduct);
+export default router;

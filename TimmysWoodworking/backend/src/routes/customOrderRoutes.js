@@ -1,0 +1,13 @@
+import express from 'express';
+import { body } from 'express-validator';
+import { createCustomOrder, deleteCustomOrder, getCustomOrder, listCustomOrders, updateCustomOrder } from '../controllers/customOrderController.js';
+import { protect } from '../middleware/authMiddleware.js';
+import { upload } from '../middleware/uploadMiddleware.js';
+import { validate } from '../validators/commonValidators.js';
+const router = express.Router();
+router.post('/', upload.array('referenceImages', 5), [body('email').isEmail(), body('details').notEmpty()], validate, createCustomOrder);
+router.get('/', protect, listCustomOrders);
+router.get('/:id', protect, getCustomOrder);
+router.patch('/:id', protect, updateCustomOrder);
+router.delete('/:id', protect, deleteCustomOrder);
+export default router;

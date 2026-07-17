@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root { color-scheme: light; font-family: Inter, Poppins, system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html, body, #root { min-width: 0; overflow-x: hidden; }
+body { margin: 0; background: #fbfaf7; color: #271a12; }
+img, video, canvas, svg { max-width: 100%; }
+.font-display { font-family: Montserrat, Inter, sans-serif; }
+.section { @apply px-4 sm:px-6 lg:px-8 py-12 sm:py-16; }
+.container-page { @apply mx-auto w-full max-w-7xl; }
+.btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-md bg-[#7a4a28] px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#5d361d] disabled:cursor-not-allowed disabled:opacity-60; }
+.btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-md border border-[#d8c8b5] bg-white px-5 py-3 text-sm font-semibold text-[#4d3020] transition hover:border-[#7a4a28] hover:text-[#7a4a28]; }
+.card { @apply rounded-lg border border-[#eadfd1] bg-white shadow-[0_14px_40px_rgba(77,48,32,0.08)]; }
+.input { @apply w-full rounded-md border border-[#d8c8b5] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#7a4a28] focus:ring-2 focus:ring-[#7a4a28]/15; }
+.skeleton { @apply animate-pulse rounded-md bg-[#eadfd1]; }

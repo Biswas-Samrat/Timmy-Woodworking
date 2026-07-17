@@ -1,0 +1,26 @@
+import express from "express";
+import authRoutes from "./authRoutes.js";
+import productRoutes from "./productRoutes.js";
+import categoryRoutes from "./categoryRoutes.js";
+import orderRoutes from "./orderRoutes.js";
+import contactRoutes from "./contactRoutes.js";
+import customOrderRoutes from "./customOrderRoutes.js";
+import customerRoutes from "./customerRoutes.js";
+import settingsRoutes from "./settingsRoutes.js";
+import dashboardRoutes from "./dashboardRoutes.js";
+import faqRoutes from "./faqRoutes.js";
+import debugRoutes from "./debugRoutes.js";
+
+const router = express.Router();
+router.use("/auth", authRoutes);
+router.use("/products", productRoutes);
+router.use("/categories", categoryRoutes);
+router.use("/orders", orderRoutes);
+router.use("/contact", contactRoutes);
+router.use("/custom-orders", customOrderRoutes);
+router.use("/customers", customerRoutes);
+router.use("/settings", settingsRoutes);
+router.use("/dashboard", dashboardRoutes);
+router.use("/faqs", faqRoutes);
+router.use("/debug", debugRoutes);
+export default router;

@@ -1,0 +1,3 @@
+export default function Story() {
+  return <section className="section"><div className="container-page grid items-center gap-8 lg:grid-cols-2"><div><p className="text-sm font-bold uppercase tracking-wider text-[#9b6b43]">About Us</p><h1 className="font-display mt-2 text-4xl font-bold">A small workshop with a long-view approach.</h1><p className="mt-4 leading-8 text-[#6b5647]">Timmy's Woodworking creates furniture and home pieces that balance modern restraint with warm natural character.</p></div><img className="h-[420px] w-full rounded-lg object-cover" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80" alt="Woodworking shop" /></div></section>;
+}
